@@ -12,7 +12,7 @@ The AGF1 file framing contract is described in `protocol/AGF1.md`. Later source 
 
 ## Test coverage
 
-Python tests include cryptographic round trips, wrong recipient and forged signatures, key persistence, frame loss/duplicate/corruption, receipt validation and replay, independent evidence verification and multi-hop forwarding. The standalone `demo.py` uses synthetic data and temporary state. It does not use a physical camera. The original academic prototype was demonstrated on two physical devices with two handovers. The public Android build is unverified.
+Python tests include cryptographic round trips, wrong recipient and forged signatures, key persistence, frame loss/duplicate/corruption, receipt validation and replay, independent evidence verification and multi-hop forwarding. The standalone `demo.py` uses synthetic data and temporary state. It does not use a physical camera. The original academic prototype was demonstrated on two physical devices with two handovers. The public Android debug APK compiled successfully using Gradle 8.9. Physical-device retesting is pending.
 
 ## External documentation
 

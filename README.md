@@ -89,16 +89,16 @@ Choose a new passphrase of at least 12 characters when prompted. Never place it 
 
 Open the `android/` directory in Android Studio. The public build scaffold uses JDK 17, Android SDK 35, Android Gradle Plugin 8.7.3, Kotlin 2.1.21, and Gradle 8.9. Minimum Android version: 12 (API 31).
 
-Sync the project with Gradle 8.9 using Android Studio or an installed Gradle distribution. No Gradle wrapper binaries are bundled. From `android/`, if Gradle 8.9 is installed and Android SDK is configured:
+Sync the project with Gradle 8.9 using Android Studio or an installed Gradle distribution. The verified Gradle 8.9 Wrapper is included. From `android/`, if Gradle 8.9 is installed and Android SDK is configured:
 
 ```powershell
-gradle wrapper --gradle-version 8.9
+# Gradle Wrapper is already included
 .\gradlew.bat assembleDebug
 ```
 
 Install the generated `app/build/outputs/apk/debug/app-debug.apk` only on an authorized test device. The application ID is `com.airgap.forensics.githubdemo`, different from the original `com.airgap.forensics` installation. It creates fresh keys and a separate app journal. The namespace remains unchanged for source compatibility.
 
-The reconstructed Android source and new build configuration require a fresh Android Studio build and physical-device verification; this release does not include a signed APK or claim that this exact public scaffold has been built.
+The reconstructed Android application successfully compiled using Gradle 8.9. Physical-device retesting is pending. No APK is bundled. Initial wrapper execution requires access to the Gradle distribution server.
 
 ## Physical demonstration
 
@@ -120,7 +120,8 @@ For the forwarding and independent verification commands, see [demo guide](docs/
 | In-process protocol demo | Original bytes matched; replay rejected |
 | Original academic prototype | Physical laptop/Android transfer, receipt authentication and two linked custody handovers demonstrated |
 | Original benchmark | 1 KiB: 9 frames, passed; larger-file timings not recorded here |
-| Public Android build / physical retest | Pending |
+| Android debug APK compilation | BUILD SUCCESSFUL |
+| Physical-device retest | Pending |
 
 The original academic assessment included physical-device validation and tampered-file rejection. This public snapshot was reconstructed from the development source packages and its Python tests were run again. These results are not an independent security certification or a performance guarantee.
 
